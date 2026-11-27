@@ -12,7 +12,6 @@ public class ZakleteDvere implements Runnable {
 
     @Override
     public void run() {
-        // Plná varianta: nejmenší prvočíselný palindrom
         int kod = najdiKod();
         if (kod == -1) {
             System.out.println(jmeno + ": v intervalu žádný kód není.");
